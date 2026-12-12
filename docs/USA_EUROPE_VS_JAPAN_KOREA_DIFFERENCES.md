@@ -1,5 +1,7 @@
 # Viva Piñata on Xbox 360 — USA/Europe vs Japan/Korea
 
+[Evidence and dataset guide](EVIDENCE.md) · [Audio and localisation](LOCALISATION.md)
+
 **Only the header of `default.xex` differs among the 1,009 files on each retail disc.** All 1,008 other files match by exact path, size and SHA-256. The two executables have different media IDs, versions and region masks, but their stored bodies are byte-for-byte identical.
 
 ## Which releases were compared?
@@ -30,7 +32,7 @@ Each XDVDFS filesystem contains 5,223,709,743 readable file bytes. No files were
 | `$SystemUpdate/*` | 1 | 3,100,672 |
 | `gardensave.png` and `settingssave.png` | 2 | 17,748 |
 
-Both discs contain the same 17 localized audio files under `Beta/xwavebankloc/`, including Japanese, Korean, US English and separate Spanish and Latin American Spanish entries. The archives list the same 16 language codes. Language labels and audio variants do not count as separate retail builds. This file inventory does not establish which options appear in each console locale.
+Both discs share 18 named bundles and 17 localized speech banks. The [locale inventory](LOCALISATION.md) accounts for 61 labelled files and 1,044,931,643 bytes per disc. All 17 banks declare 1,058 entries each. The archive names list 16 language codes. Neither the labels nor the entry counts establish which options appear on a console.
 
 ## Executable and code
 

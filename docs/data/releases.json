@@ -1,0 +1,42 @@
+{
+  "US_EU": {
+    "release": "USA/Europe",
+    "archive_bytes": 5848457960,
+    "archive_sha256": "112b8f54ba1c3e8e755bfaba5e5ed2b9e9ef719904093a6207236138faea2255",
+    "iso_bytes": 7834892288,
+    "iso_sha256": "ed732daec607cb4e2b5be4d58f89b51f3e9408cf258ebdb94d8554568eef752b",
+    "files": 1009,
+    "file_bytes": 5223709743,
+    "Title ID": "4D5307F2",
+    "Media ID": "690B3287",
+    "Version": "0.0.0.1",
+    "Base version": "0.0.0.1",
+    "Disc": "1 / 1",
+    "Region mask": "00FF00FF",
+    "save_id": "00000000",
+    "xex_sha256": "e9c50a67db15aa59d4887f819e103db0718f1392f5577e01547c5711d92f18d5",
+    "header_sha256": "b507b312c49ec3d2233fb06efc4b1c5e712a5dc41b917f92111f8b4816abd4ec",
+    "body_sha256": "6c4b9ad177ad87704cc2f15e1f69ff086044e22f62cdf381f703af9e1f977d24",
+    "body_bytes": 3231744
+  },
+  "JP_KR": {
+    "release": "Japan/Korea",
+    "archive_bytes": 5848450934,
+    "archive_sha256": "a0dd79d68ed69b84e039ef7f1e12dd107160bc5ea57d3c1f06b447fdafae99db",
+    "iso_bytes": 7834892288,
+    "iso_sha256": "38ccf1fd0dbd63004c43fb688de0d7931664eae8223be013450a5285b837d61a",
+    "files": 1009,
+    "file_bytes": 5223709743,
+    "Title ID": "4D5307F2",
+    "Media ID": "39A3EE9F",
+    "Version": "0.0.0.3",
+    "Base version": "0.0.0.3",
+    "Disc": "1 / 1",
+    "Region mask": "0000FD00",
+    "save_id": "00000000",
+    "xex_sha256": "d09e7920c2a47a0ae24c7b98faf0e2970525fe165986117e3c9cf6c97d15914a",
+    "header_sha256": "4072441ce31839d13f20b0f210dbab9461dab5cc6d9b7d9034e2aaad18a41d39",
+    "body_sha256": "6c4b9ad177ad87704cc2f15e1f69ff086044e22f62cdf381f703af9e1f977d24",
+    "body_bytes": 3231744
+  }
+}
