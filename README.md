@@ -3,6 +3,7 @@
 This repository documents early work on a native Windows port of the original *Viva Piñata* (title ID `4D5307F2`). It contains research notes only. There is no playable release here.
 
 - [Disc identification and first boot tests](docs/OVERVIEW.md)
+- [Regional differences between USA/Europe and Japan/Korea](docs/USA_EUROPE_VS_JAPAN_KOREA_DIFFERENCES.md)
 - [Translation results and remaining gaps](docs/GAPS.md)
 
-The notes cover the USA/Europe retail disc. A regional comparison and DLC inventory are still undocumented.
+The boot and translation notes cover the USA/Europe disc. The regional comparison also covers Japan/Korea. DLC is outside the scope of these notes.
